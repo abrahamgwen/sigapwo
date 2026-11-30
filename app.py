@@ -1,4 +1,6 @@
 """SIGAP-WO: Sistem Penjadwalan Rigless Workover Berbasis Peluang Gangguan."""
+import os
+os.environ.setdefault("OMP_NUM_THREADS", "1")   # cegah XGBoost berebut CPU di Streamlit Cloud
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
