@@ -82,7 +82,7 @@ def feats(df):
 def fit(tr, a):
     m = xgb.XGBRegressor(objective="reg:quantileerror", quantile_alpha=a, n_estimators=300,
                          max_depth=2, learning_rate=0.05, min_child_weight=2, subsample=0.8,
-                         colsample_bytree=0.8, random_state=0)
+                         colsample_bytree=0.8, random_state=0, n_jobs=1)
     return m.fit(tr[F], tr.UPDT)
 
 
