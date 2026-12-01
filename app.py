@@ -1,6 +1,6 @@
 """SIGAP-WO: Sistem Penjadwalan Rigless Workover Berbasis Peluang Gangguan."""
 import os
-os.environ.setdefault("OMP_NUM_THREADS", "1")   # cegah XGBoost berebut CPU di Streamlit Cloud
+os.environ.setdefault("OMP_NUM_THREADS", "1") 
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
@@ -20,7 +20,7 @@ NAMA_FITUR = {"lag1": "UPDT 1 bulan lalu", "lag2": "UPDT 2 bulan lalu", "roll3_m
 
 
 # =====================================================================
-# PERHITUNGAN (di-cache supaya model tidak dilatih ulang tiap klik)
+# PERHITUNGAN
 # =====================================================================
 @st.cache_data(show_spinner=False)
 def forecast_2026(seed):
